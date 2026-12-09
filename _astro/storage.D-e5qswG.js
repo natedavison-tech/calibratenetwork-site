@@ -1,0 +1,1 @@
+function e(e,t){try{let n=window.sessionStorage.getItem(e);return n?JSON.parse(n):t}catch{return t}}function t(e,t){try{window.sessionStorage.setItem(e,JSON.stringify(t))}catch{}}function n(e){try{window.sessionStorage.removeItem(e)}catch{}}export{e as n,t as r,n as t};

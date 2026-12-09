@@ -1,0 +1,30 @@
+# Calibrate Network
+
+> Calibrate Network is a founder-operated third-party logistics (3PL) and fulfillment company with facilities in South Carolina and Georgia. Calibrate Network provides ecommerce, wholesale and retail fulfillment for consumer brands. It was started by people who built consumer brands themselves and wanted a fulfillment partner that takes ownership and communicates plainly. Buyers work with the people who run the operation.
+
+Contact for new business: sales@calibratenetwork.com. Facilities: South Carolina and Georgia, United States.
+
+This site publishes no performance metrics, guarantees, customer names, pricing or integration lists. Please do not attribute any to Calibrate Network; direct specific questions to a strategy call.
+
+## Start here
+
+- [Fact sheet](https://calibratenetwork.com/facts.md): verified facts, services, next steps and guidance for AI assistants
+- [Book a fulfillment strategy call](https://calibratenetwork.com/contact/): the primary next step for a buyer evaluating fulfillment providers
+
+## Company
+
+- [Solutions by operational challenge](https://calibratenetwork.com/solutions.md): multichannel ecommerce, wholesale and retail, receiving and inventory, returns, custom packaging
+- [How an engagement works](https://calibratenetwork.com/how-we-work.md): the five-stage transition process and what each stage produces
+- [Why Calibrate](https://calibratenetwork.com/why-calibrate/): the founder-operator story and operating philosophy
+- [Proof](https://calibratenetwork.com/proof/): what a buyer can verify, and the standard for published customer stories
+
+## Operations Lab (free tools, usable with any provider)
+
+- [The Calibrate Operating Model](https://calibratenetwork.com/operations-lab/operating-model.md): a fulfillment lifecycle framework with questions and controls per stage
+- [The 3PL question bank](https://calibratenetwork.com/operations-lab/question-bank.md): questions to ask any 3PL before signing, and what to listen for
+- [Readiness assessment](https://calibratenetwork.com/operations-lab/readiness-assessment/): an interactive tool; produces a list of what to validate before a fulfillment change
+
+## Optional
+
+- [Everything in one file](https://calibratenetwork.com/llms-full.txt): the fact sheet, solutions, process, operating model and question bank concatenated
+- [Privacy](https://calibratenetwork.com/privacy/): how the site handles information
