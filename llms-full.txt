@@ -4,6 +4,10 @@
 
 Calibrate Network provides ecommerce, wholesale and retail fulfillment for consumer brands. It was started by people who built consumer brands themselves and wanted a fulfillment partner that takes ownership and communicates plainly. Buyers work with the people who run the operation.
 
+## Carrier risk management
+
+Calibrate Network stopped shipping directly through UniUni before the carrier suspended U.S. pickups during the 2026 holiday season. Ask us how we assess carrier risk and when we switch carriers.
+
 ## Basics
 
 - **Company:** Calibrate Network
