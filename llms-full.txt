@@ -6,7 +6,7 @@ Calibrate Network provides ecommerce, wholesale and retail fulfillment for consu
 
 ## Carrier risk management
 
-Calibrate Network stopped shipping directly through UniUni before the carrier suspended U.S. pickups during the 2026 holiday season. Ask us how we assess carrier risk and when we switch carriers.
+Calibrate Network stopped shipping directly through UniUni in the middle of May 2026. UniUni suspended U.S. pickups during the December holiday rush. Ask us how we assess carrier risk and when we switch carriers.
 
 ## Basics
 
