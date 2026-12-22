@@ -16,7 +16,7 @@ We use Logiwa WMS (warehouse management system) across both facilities. Multi-ca
 - [Machine-readable facts](https://calibratenetwork.com/facts.md): the same facts in Markdown.
 - [Fulfillment solutions](https://calibratenetwork.com/solutions/): ecommerce and DTC, wholesale and retail POs, inbound inventory, returns, kitting and custom packaging.
 - [How a transition works](https://calibratenetwork.com/how-we-work/): operating design, systems testing, cutover and review.
-- [Proof](https://calibratenetwork.com/proof/): what buyers can verify and how customer stories are supported.
+- [Anonymous customer stories](https://calibratenetwork.com/proof/#stories): [fashion warehouse transfer](https://calibratenetwork.com/proof/#fashion), [seasonal decor peak shipping](https://calibratenetwork.com/proof/#decor) and [snack kitting and multichannel fulfillment](https://calibratenetwork.com/proof/#snacks). These are individual account results, not service guarantees.
 - [Book a live warehouse tour](https://calibratenetwork.com/contact/#tour) or [talk with the team](https://calibratenetwork.com/contact/).
 
 ## Supporting detail

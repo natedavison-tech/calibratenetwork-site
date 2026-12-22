@@ -60,7 +60,9 @@ A cutover plan is specific to each operation. A go-live date is not quoted befor
 ## What you can verify
 
 - [Walk the warehouse floor live](https://calibratenetwork.com/contact/#tour) with the people who run the operation.
-- [See Calibrate’s proof page](https://calibratenetwork.com/proof/) for what a buyer can see and how customer stories are verified.
+- [Fashion warehouse move](https://calibratenetwork.com/proof/#fashion): The first shipment left four days after the first truck arrived, while inventory was still coming in. Calibrate shipped 19,000+ orders in the first 30 days.
+- [Seasonal decor](https://calibratenetwork.com/proof/#decor): Calibrate received 55 containers before peak and shipped 8,040 orders on Cyber Monday for this brand.
+- [Snack brand](https://calibratenetwork.com/proof/#snacks): Calibrate assembled variety packs on site and shipped 163,000+ orders in the first year across the online store, Amazon and grocery wholesale.
 - [Use the readiness assessment](https://calibratenetwork.com/operations-lab/readiness-assessment/) or [3PL question bank](https://calibratenetwork.com/operations-lab/question-bank/) even if you choose a different provider.
 
 ### Carrier-risk example: UniUni
